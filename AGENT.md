@@ -1,6 +1,6 @@
 # giga-observe 開發手冊 (AGENT.md)
 
-> **出處**:2026-10-06 由 `D:檔案分享程式碼DevOpsDiagram` 複製(未含資料、備份、`.env`),作為 GigaNexus 的觀測服務(甘特圖 W9-8,規劃見 `../giga-api-gateway-bff/docs/MONITORING-PLAN.md`)。原專案只作參考、不修改;本專案自有 MongoDB / Redis,**測試區與正式區各一套、不共用**。下文仍沿用原專案名稱,改名與擴充於 W9-8 進行。
+> **出處**:2026-10-06 由 `D:檔案分享程式碼DevOpsDiagram` 複製(未含資料、備份、`.env`),作為 GigaNexus 的觀測服務(甘特圖 W9-8,規劃見 `../giga-api-gateway-bff/docs/archive/MONITORING-PLAN.md`)。原專案只作參考、不修改;本專案自有 MongoDB / Redis,**測試區與正式區各一套、不共用**。下文仍沿用原專案名稱,改名與擴充於 W9-8 進行。
 
 > 本文件是 AI 程式助手（如 Claude、Gemini）在本專案中的行為準則。
 > 所有 AI 協作開發必須遵守以下規範。
@@ -50,6 +50,7 @@ Claude 與 Gemini **都可以**做所有工作:規劃與技術文件、需求企
 - 圖裡找不到(新增的檔案還沒重建、文件變更還沒 `--update`),或要看目錄職責與「要改 X → 看哪裡」時,再看 `docs/PROJECT-MAP.md`。
 - 沒有 `graphify-out/` 時直接看專案地圖;是否建圖由使用者決定(程式碼用語法解析不花 token,文件由 AI 閱讀會花 token)。`graphify-out/` 是本機產出,不進版控(列在 `.gitignore`)。
 - CodeGraph 已於 2026-12-02 停用;`.codegraph/` 是舊索引,可直接刪除。
+- **文件封存**:當下需求寫的一次性文件(測試 / 驗收報告、審查紀錄、給 Gemini 的提示詞與畫面交接),在該項工作驗收完成後;以及已完成、已取消或已被取代的計畫 / 設計文件,用 `git mv` 搬到 `docs/archive/`(保留原子目錄,例如 `docs/archive/test-reports/`),並把其他文件指向它的連結改成新路徑。`.graphifyignore` 已排除 `**/docs/archive/`,graphify 不讀封存文件。規格與現況文件(PRD、ARCHITECTURE、API、DATABASE、DEPLOYMENT、PROJECT-MAP、各 GUIDE、RUNBOOK、HANDOFF、Gherkin、ADR、DevelopmentProcess 修改紀錄)不封存,直接更新內容。
 
 ---
 

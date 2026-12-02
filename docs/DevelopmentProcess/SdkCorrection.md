@@ -110,7 +110,7 @@
 
 ## 2026-09-18｜補上 `reportJob()` 的測試覆蓋
 
-**內容**：無程式異動。撰寫 [SERVICE_PATCHES.md](../SERVICE_PATCHES.md) 要 DAS 採用 `reportJob()` 時發現它完全沒有測試覆蓋 —— 在叫別的團隊改他們的排程核心之前，這個介面應該先有保障。
+**內容**：無程式異動。撰寫 [SERVICE_PATCHES.md](../archive/SERVICE_PATCHES.md) 要 DAS 採用 `reportJob()` 時發現它完全沒有測試覆蓋 —— 在叫別的團隊改他們的排程核心之前，這個介面應該先有保障。
 
 **新增測試**（`backend/tests/sdk.test.js`，5 項）
 - 成功執行產生一筆 `kind: job` 紀錄，欄位對應正確（`method: JOB`、`path` 為 job 名稱、`trigger`、`cronExpr`、`actions`）
@@ -151,4 +151,4 @@
 - 整體測試 82 項通過
 - 本機 GigaKS 重建後日誌無任何 `devops-reporter` 錯誤
 
-**手冊同步**：[INTEGRATION_GUIDE.md](../INTEGRATION_GUIDE.md) §6 與 [SERVICE_PATCHES.md](../SERVICE_PATCHES.md) §10 對「不會拖慢你的服務」的說明，在此修正前對使用 ORM 的服務並不成立。修正後說明重新成立，內容無需改寫。
+**手冊同步**：[INTEGRATION_GUIDE.md](../INTEGRATION_GUIDE.md) §6 與 [SERVICE_PATCHES.md](../archive/SERVICE_PATCHES.md) §10 對「不會拖慢你的服務」的說明，在此修正前對使用 ORM 的服務並不成立。修正後說明重新成立，內容無需改寫。

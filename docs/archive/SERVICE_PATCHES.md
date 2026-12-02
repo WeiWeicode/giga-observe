@@ -2,7 +2,7 @@
 
 > **這份是給各服務後端開發者的，照著複製貼上就能完成接入。**
 > 每個服務的程式碼片段都已對照你們專案裡的實際內容標好位置。
-> 原理與進階用法見 [INTEGRATION_GUIDE.md](./INTEGRATION_GUIDE.md)。
+> 原理與進階用法見 [INTEGRATION_GUIDE.md](../INTEGRATION_GUIDE.md)。
 
 **文件版本**：v1.0 ｜ **建立日期**：2026-09-18
 
@@ -553,4 +553,4 @@ docker compose logs <你的服務> --tail 30
 
 - 要 Key、節點沒出現在架構圖上 → 平台維護者
 - SDK 有 bug、想要新功能 → 平台維護者
-- 更詳細的用法（記錄執行動作、抽樣、自訂遮蔽欄位）→ [INTEGRATION_GUIDE.md](./INTEGRATION_GUIDE.md)
+- 更詳細的用法（記錄執行動作、抽樣、自訂遮蔽欄位）→ [INTEGRATION_GUIDE.md](../INTEGRATION_GUIDE.md)

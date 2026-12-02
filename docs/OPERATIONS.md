@@ -1,6 +1,6 @@
 # giga-observe 維運手冊
 
-> 對象:Gateway / IT 維運人員。規劃與決策見 `../giga-api-gateway-bff/docs/MONITORING-PLAN.md`;使用方式見 `../GigaItApp/docs/OBSERVE-MANUAL.md`;服務接入見 [INTEGRATION_GUIDE.md](INTEGRATION_GUIDE.md)。
+> 對象:Gateway / IT 維運人員。規劃與決策見 `../giga-api-gateway-bff/docs/archive/MONITORING-PLAN.md`;使用方式見 `../GigaItApp/docs/OBSERVE-MANUAL.md`;服務接入見 [INTEGRATION_GUIDE.md](INTEGRATION_GUIDE.md)。
 
 ---
 
