@@ -162,7 +162,7 @@
 
 **需求來源**：PRD §9 首波接入對象、US-05
 
-**內容**：依 [SERVICE_PATCHES.md](../SERVICE_PATCHES.md) §3~§5 接入 `general-backend`、`general-filebackend`、`general-smbbackend`。
+**內容**：依 [SERVICE_PATCHES.md](../archive/SERVICE_PATCHES.md) §3~§5 接入 `general-backend`、`general-filebackend`、`general-smbbackend`。
 
 **修改**（三個服務各四處，皆在 `GeneralBackend/` 底下）
 
@@ -198,7 +198,7 @@
 
 **需求來源**：PRD §9 首波接入對象、US-05
 
-**內容**：依 [SERVICE_PATCHES.md](../SERVICE_PATCHES.md) §6 接入 `notesapp-backend`。
+**內容**：依 [SERVICE_PATCHES.md](../archive/SERVICE_PATCHES.md) §6 接入 `notesapp-backend`。
 
 **修改**（`NotesAPP/` 底下）
 
@@ -233,7 +233,7 @@
 
 **需求來源**：PRD §9 首波接入對象、US-05
 
-**內容**：依 [SERVICE_PATCHES.md](../SERVICE_PATCHES.md) §2 接入 `bpm-backend`。
+**內容**：依 [SERVICE_PATCHES.md](../archive/SERVICE_PATCHES.md) §2 接入 `bpm-backend`。
 
 **修改**（`BPM/` 底下）
 
@@ -268,7 +268,7 @@
 
 **需求來源**：PRD §9 首波接入對象、D-08 排程服務接法
 
-**內容**：依 [SERVICE_PATCHES.md](../SERVICE_PATCHES.md) §7 接入 `das-scheduler`，分 HTTP 與排程兩部分。
+**內容**：依 [SERVICE_PATCHES.md](../archive/SERVICE_PATCHES.md) §7 接入 `das-scheduler`，分 HTTP 與排程兩部分。
 
 **修改**（`AutomatedSchedulingBackend/` 底下）
 

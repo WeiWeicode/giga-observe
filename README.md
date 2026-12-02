@@ -1,6 +1,6 @@
 # giga-observe 觀測服務
 
-GigaNexus 的 API / Nginx / 前端監控資料後端(Gateway 規劃見 `../giga-api-gateway-bff/docs/MONITORING-PLAN.md`,甘特圖 W9)。
+GigaNexus 的 API / Nginx / 前端監控資料後端(Gateway 規劃見 `../giga-api-gateway-bff/docs/archive/MONITORING-PLAN.md`,甘特圖 W9)。
 由 DevOpsDiagram 複製改造;原專案只作參考、不修改。畫面在 GigaItApp「API Gateway 管理 › 架構觀測」,經 BFF `/api/observe/*` 讀取。
 
 | 項目 | 內容 |
